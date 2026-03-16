@@ -1,0 +1,86 @@
+/* remove margens padrão do navegador */
+@import url('https;fonts.googleapis.comcss2?family=poppins..wght@300;400;500;700;800&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'poppins', sans-serif;
+}
+/* fundo agora com um tom de rosa bem claro para aparecer app de padaria */ 
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #ab24e0;
+
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+}
+.container .card {
+    position: relative;
+    width: 320px;
+    height: 440px;
+    /*Sombra ajustada para um brilho sutil rosa claro*/
+    box-shadow: inset 7px 7px 7px rgb(255, 255, 255),inset -5px 5px 15px rgb(165, 101, 224),5px 5px 15px rgb(242, 242, 242);
+    border-radius: 15px;
+    margin: 30px;
+
+}
+.container .card .box {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    background:#a62dda;/* fundo interno um pouco mais claro que o body*/
+    border: 1px solid #ffffff;
+    border-radius: 15px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    transform: 0.5s;
+}
+    .container .card:hover .box{
+        transform: translateY(-20px);
+        background: linear-gradient(45deg, #fcfcfc, #ae00ff);
+        box-shadow: 0 15px 35px rgba(rgb(242, 241, 242), rgb(255, 255, 255), rgb(233, 209, 255), alpha)
+    }
+    container .card .box .content {
+    padding: 20px;
+    text-align: center;
+}
+.container .card .box .content .icon {
+    font-size: 4em;
+    color: rgb(199, 68, 231);
+    margin-bottom: 20px;
+}
+.container .card:hover .box .content .icon {
+    color: #ffffffa1;
+    transform: scale(1.1);
+}
+.container .card .box .content h2{
+    position: absolute;
+    top: -5px;
+    right: 10px;
+    font-size: 5em;
+    color: rgba(202, 98, 223, 0.233);
+}
+.container .card .box .content h3{ 
+    font-size: 1.8em;
+    color: #ffffff;
+    margin-bottom: 10px;
+} 
+.container .card .box .content p{
+    font-size: 0.9em;
+    font-weight: 500;
+    color:#040005e1;
+    line-height: 1.8;
+    transition: 0.5s;
+}
